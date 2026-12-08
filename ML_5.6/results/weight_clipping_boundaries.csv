@@ -1,0 +1,5 @@
+Layer,Total weights,Min weight,Max weight,Weights at -1,Weights at +1,Boundary weights,"Boundary weights, %",Outside boundaries
+1,100352,-0.25071713,0.23779592,0,0,0,0.0,0
+2,8192,-0.4290556,0.5056113,0,0,0,0.0,0
+3,2048,-0.63031185,0.725883,0,0,0,0.0,0
+4,320,-0.8652531,1.0,0,1,1,0.3125,0

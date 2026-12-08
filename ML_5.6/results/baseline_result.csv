@@ -1,0 +1,2 @@
+Method,L1,L2,Dropout,Weight clipping,Gradient clipping,"Train accuracy, %","Val accuracy, %",Train loss,Val loss,Dead neurons,"Dead neurons, %","Sparsity, %","Generalization gap, pp","Training time, s"
+Baseline,0.0,0.0,0.0,,,88.14999999999999,85.5,0.33585920609988146,0.4145630064003417,4,1.7857142857142856,14.52052077322562,2.649999999999997,9.362283000024036

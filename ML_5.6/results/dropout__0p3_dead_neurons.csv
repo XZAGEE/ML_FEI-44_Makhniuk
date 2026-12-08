@@ -1,0 +1,4 @@
+Layer,Total neurons,Dead neurons,Active neurons,"Dead neurons, %"
+1,128,0,128,0.0
+2,64,0,64,0.0
+3,32,0,32,0.0

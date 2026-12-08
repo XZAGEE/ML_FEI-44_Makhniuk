@@ -222,3 +222,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 ML_3/results/fasttext.model*
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc

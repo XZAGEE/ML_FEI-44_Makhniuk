@@ -1,0 +1,4 @@
+Layer,Baseline,Gradient clipping = 0.1,Gradient clipping = 1.0,Gradient clipping = 5.0
+1,0.0,0.0,0.0,0.0
+2,3.125,4.6875,4.6875,3.125
+3,6.25,12.5,9.375,6.25

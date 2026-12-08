@@ -1,0 +1,10 @@
+Criterion,Method,Value,"Val accuracy, %"
+"Val accuracy, %",Dropout = 0.1,86.33999999999999,86.33999999999999
+Val loss,Dropout = 0.1,0.39841285580622726,86.33999999999999
+Dead neurons,Dropout = 0.1,0.0,86.33999999999999
+Dead neurons,L2 = 0.0001 + Dropout = 0.2,0.0,85.72
+Dead neurons,Dropout = 0.2,0.0,85.68
+Dead neurons,Dropout = 0.3,0.0,85.0
+Dead neurons,Dropout = 0.5,0.0,77.42
+"Sparsity, %",L1 = 0.01,99.59427293710328,72.32
+Absolute gap,L1 = 0.01,0.7450000000000068,72.32

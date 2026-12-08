@@ -1,0 +1,3 @@
+Вибірка,Initial Loss,Final Loss,"Initial Accuracy, %","Final Accuracy, %","Accuracy improvement, pp"
+Train,2.7635520328387058,0.33585920609988146,9.53,88.14999999999999,78.61999999999999
+Validation,2.768760419340703,0.4145630064003417,9.44,85.5,76.06
